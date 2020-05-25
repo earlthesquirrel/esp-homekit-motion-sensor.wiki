@@ -1,6 +1,6 @@
 Welcome to the esp-homekit-motion-sensor wiki!
 
-**OTA Instructions**
+**Getting Started**
 
 This accessory firmware uses an over the air mechanism (OTA) to download and install pre-compiled firmware directly to your device from GitHb
 
