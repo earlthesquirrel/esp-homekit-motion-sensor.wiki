@@ -9,12 +9,12 @@ The OTA mechanism was created by HomeACessoryKid, I’ve included some quick sta
 https://github.com/HomeACcessoryKid/life-cycle-manager
 Installing pre-built firmware OTA
 
-The simplest way to get up and running involves two stages:-
+The simplest way to get up and running involves two steps:-
 
-    Stage 1 - flashing the OTA firmware to your device
-    Stage 2 - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub
+Step 1 - flashing the OTA firmware to your device
+Step 2 - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub
 
-Stage 1 - installing OTA firmware to your device
+Step 1 - installing OTA firmware to your device
 
 To install the OTA firmware we need to download the bootloader.bin file from here:-
 
@@ -22,10 +22,11 @@ https://github.com/earlthesquirrel/esp-homekit-motion-sensor/releases
 
 You then need to erase and flash this file to your device as follows, I assume here you have esptool.py installed and know how to put you device into flash mode:-
 
-esptool.py -p /dev/cu.usbserial erase_flash
+    esptool.py -p /dev/cu.usbserial erase_flash
 
-esptool.py -p /dev/cu.usbserial --baud 230400 write_flash -fs 8m -fm dout -ff 40m 0x0 bootloader.bin
-Stage 2 - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub
+    esptool.py -p /dev/cu.usbserial --baud 230400 write_flash -fs 8m -fm dout -ff 40m 0x0 bootloader.bin
+
+Step 2 - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub
 
 When your device restarts, it will be operating as a Wifi access point, connect to the device with your iOS device, by selecting it in settings->wifi. You will then be promoted with a configuration web page:
 
