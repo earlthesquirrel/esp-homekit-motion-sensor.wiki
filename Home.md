@@ -18,7 +18,7 @@ Stage 1 - installing OTA firmware to your device
 
 To install the OTA firmware we need to download the bootloader.bin file from here:-
 
-https://github.com/maccoylton/esp-homekit-motion-sensor/releases
+https://github.com/earlthesquirrel/esp-homekit-motion-sensor/releases
 
 You then need to erase and flash this file to your device as follows, I assume here you have esptool.py installed and know how to put you device into flash mode:-
 
@@ -35,7 +35,8 @@ When your device restarts, it will be operating as a Wifi access point, connect 
     enter filename - main.bin.
     click the join button
 
-The device will now re-boot, connect to your Wifi network, download and flash the main.bin file from the latest release from the repository github.com/maccoylton/homekit_wifi_thermostat. Once this is completed the device will reboot again and be ready to be paired like any standard HomeKit Accessory.
+The device will now re-boot, connect to your Wifi network, download and flash the main.bin file from the latest release from the repository. Once this is completed the device will reboot again and be ready to be paired like any standard HomeKit Accessory.
+
 Updating pre-built firmware OTA
 
 To update your accessory firmware to the latest release, in the accessory you will see a firmwareupdate switch, set this to on and the latest version of the firmware will be automatically downloaded and flashed. The accessory will reboot once the flash has completed, if no updated flash is available, it will revert back to the current version already installed.
