@@ -11,8 +11,8 @@ Installing pre-built firmware OTA
 
 The simplest way to get up and running involves two steps:-
 
-   Step 1 - flashing the OTA firmware to your device
-   Step 2 - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub
+* Step 1 - flashing the OTA firmware to your device
+* Step 2 - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub
 
 Step 1 - installing OTA firmware to your device
 
@@ -22,19 +22,18 @@ https://github.com/earlthesquirrel/esp-homekit-motion-sensor/releases
 
 You then need to erase and flash this file to your device as follows, I assume here you have esptool.py installed and know how to put you device into flash mode:-
 
-    esptool.py -p /dev/cu.usbserial erase_flash
-
-    esptool.py -p /dev/cu.usbserial --baud 230400 write_flash -fs 8m -fm dout -ff 40m 0x0 bootloader.bin
+* esptool.py -p /dev/cu.usbserial erase_flash
+* esptool.py -p /dev/cu.usbserial --baud 230400 write_flash -fs 8m -fm dout -ff 40m 0x0 bootloader.bin
 
 Step 2 - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub
 
 When your device restarts, it will be operating as a Wifi access point, connect to the device with your iOS device, by selecting it in settings->wifi. You will then be promoted with a configuration web page:
 
-    select your WiFi by clicking on it
-    enter your WiFi password
-    enter the GitHub directory - earlthesquirrel/esp-homekit-motion-sensor  (if you want to change, just fork and set up a similar structure)
-    enter filename - main.bin.
-    click the join button
+* Select your WiFi by clicking on it
+* Enter your WiFi password
+* Enter the GitHub directory - earlthesquirrel/esp-homekit-motion-sensor  (if you want to change, just fork and set up a similar structure)
+* Enter filename - main.bin.
+* Click the join button
 
 The device will now re-boot, connect to your Wifi network, download and flash the main.bin file from the latest release from the repository. Once this is completed the device will reboot again and be ready to be paired like any standard HomeKit Accessory.
 
