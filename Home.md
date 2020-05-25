@@ -27,7 +27,7 @@ esptool.py -p /dev/cu.usbserial erase_flash
 esptool.py -p /dev/cu.usbserial --baud 230400 write_flash -fs 8m -fm dout -ff 40m 0x0 bootloader.bin
 Stage 2 - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub
 
-When your device restarts, it will be operating as a Wifi access point, connect to the device with your iOS device, by selecting it in settings->wifi. You will then be promoted with a configuration web page:-
+When your device restarts, it will be operating as a Wifi access point, connect to the device with your iOS device, by selecting it in settings->wifi. You will then be promoted with a configuration web page:
 
     select your WiFi by clicking on it
     enter your WiFi password
