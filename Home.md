@@ -11,8 +11,8 @@ Installing pre-built firmware OTA
 
 The simplest way to get up and running involves two steps:-
 
-Step 1 - flashing the OTA firmware to your device
-Step 2 - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub
+   Step 1 - flashing the OTA firmware to your device
+   Step 2 - connecting the device to your WiFi and telling it to flash the accessory firmware from GitHub
 
 Step 1 - installing OTA firmware to your device
 
